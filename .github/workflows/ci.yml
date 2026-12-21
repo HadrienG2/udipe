@@ -231,7 +231,7 @@ jobs:
         run: |
             lychee --config lychee.toml --no-progress --root-dir pages pages
       - name: Generate and upload the artifact
-        uses: actions/upload-pages-artifact@v5.0.0
+        uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: pages/
 
